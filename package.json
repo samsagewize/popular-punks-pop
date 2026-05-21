@@ -1,0 +1,41 @@
+{
+  "name": "popular-punks-pop",
+  "version": "1.0.0",
+  "description": "Popular Punks $POP staking token and launch website",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network ethereum",
+    "dev": "vercel dev",
+    "deploy:web": "vercel --prod --yes"
+  },
+  "keywords": [
+    "popular-punks",
+    "pop-token",
+    "staking",
+    "erc20",
+    "erc721"
+  ],
+  "author": "samsagewize",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.3",
+    "@openzeppelin/contracts": "^5.6.1",
+    "chai": "^4.5.0",
+    "dotenv": "^17.4.2",
+    "ethers": "^6.16.0",
+    "hardhat": "^2.28.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "cookie": "^0.7.2",
+      "serialize-javascript": "^7.0.5",
+      "tmp": "^0.2.4",
+      "undici": "^6.24.0",
+      "uuid": "^11.1.1",
+      "ws": "^8.20.1"
+    }
+  }
+}
